@@ -2,6 +2,12 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Consumo telas Casa Cuesta</title>
+
 <link rel="manifest" href="manifest.json">
 
 <meta name="theme-color" content="#111827">
@@ -13,9 +19,6 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
 <link rel="apple-touch-icon" href="icon-192.png">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Consumo de Tela México</title>
 
 <style>
 
@@ -126,16 +129,18 @@ color:#6b7280;
 }
 
 </style>
-</head>
 
+</head>
 
 <body>
 
 <header>
 Consumo de Tela Casa Cuesta Prado Sur
+
 <div class="sub">
 Traje completo · Solo saco · Solo pantalón
 </div>
+
 </header>
 
 <div class="wrap">
@@ -144,10 +149,9 @@ Traje completo · Solo saco · Solo pantalón
 
 <div class="grid">
 
-<!-- TIPO -->
-
 <div>
 <label>Tipo de pedido</label>
+
 <select id="tipo" onchange="mostrarCampos()">
 <option value="traje">Traje completo</option>
 <option value="saco">Solo saco</option>
@@ -155,39 +159,37 @@ Traje completo · Solo saco · Solo pantalón
 </select>
 </div>
 
-<!-- TALLA TRAJE -->
-
 <div id="boxTallaTraje">
 <label>Talla traje</label>
 <select id="tallaTraje"></select>
 </div>
 
-<!-- LARGO TRAJE -->
-
 <div id="boxLargoTraje">
 <label>Largo traje</label>
+
 <select id="largoTraje">
 <option value="30">30</option>
 <option value="32">32</option>
 </select>
 </div>
 
-<!-- LARGO SACO -->
-
 <div id="boxLargoSaco">
 <label>Largo saco</label>
+
 <select id="largoSaco">
 <option value="30">30</option>
 <option value="32">32</option>
 </select>
 </div>
 
-<!-- JAQUET -->
-
 <div id="boxJaquet">
+
 <label>Largo Jaquet / Traje Largo</label>
+
 <select id="largoJaquet">
+
 <option value="0">0</option>
+
 <option value="30">30</option>
 <option value="31">31</option>
 <option value="32">32</option>
@@ -207,66 +209,76 @@ Traje completo · Solo saco · Solo pantalón
 <option value="46">46</option>
 <option value="47">47</option>
 <option value="48">48</option>
-</select>
-</div>
 
-<!-- TALLA PANTALON -->
+</select>
+
+</div>
 
 <div id="boxTallaPant">
+
 <label>Talla pantalón</label>
+
 <select id="tallaPant"></select>
+
 </div>
 
-<!-- LARGO PANTALON -->
-
 <div id="boxLargoPant">
+
 <label>Largo pantalón</label>
+
 <select id="largoPant">
 <option value="38">38</option>
 <option value="40">40</option>
 </select>
+
 </div>
 
-<!-- CUADRO -->
-
 <div>
+
 <label>¿Tela de cuadro?</label>
+
 <select id="cuadro">
 <option value="no">No</option>
 <option value="si">Sí</option>
 </select>
+
 </div>
 
-<!-- MEDIDA CUADRO -->
-
 <div>
+
 <label>Tamaño cuadro (cm)</label>
+
 <input type="number" id="medida" value="0">
+
 <small>Traje x3 · Saco x2</small>
+
 </div>
 
-<!-- PRECIO METRO -->
-
 <div>
+
 <label>Precio tela por metro</label>
+
 <input type="number" id="precioMetro" value="0">
+
 </div>
 
-<!-- ANCHO TELA -->
-
 <div>
+
 <label>Ancho de tela</label>
+
 <select id="anchoTela">
 <option value="1.50">1.50 m</option>
 <option value="1.40">1.40 m</option>
 </select>
+
 </div>
 
-<!-- HECHURA -->
-
 <div>
+
 <label>Precio hechura</label>
+
 <input type="number" id="precioHechura" value="0">
+
 </div>
 
 </div>
@@ -298,63 +310,22 @@ const datos = [
 {talla:41,largoTraje:32,consumoTraje:3.10,largoSaco:32,consumoSaco:1.85,tallaPant:35,consumoPant:1.35,largoPant:40},
 
 {talla:42,largoTraje:30,consumoTraje:3.00,largoSaco:30,consumoSaco:1.80,tallaPant:36,consumoPant:1.40,largoPant:38},
-{talla:42,largoTraje:32,consumoTraje:3.10,largoSaco:32,consumoSaco:1.85,tallaPant:37,consumoPant:1.45,largoPant:40},
-
-{talla:43,largoTraje:30,consumoTraje:3.00,largoSaco:30,consumoSaco:1.80,tallaPant:38,consumoPant:1.40,largoPant:38},
-{talla:43,largoTraje:32,consumoTraje:3.10,largoSaco:32,consumoSaco:1.85,tallaPant:38,consumoPant:1.50,largoPant:40},
-
-{talla:44,largoTraje:30,consumoTraje:3.10,largoSaco:30,consumoSaco:1.85,tallaPant:39,consumoPant:1.40,largoPant:38},
-{talla:44,largoTraje:32,consumoTraje:3.20,largoSaco:32,consumoSaco:1.85,tallaPant:39,consumoPant:1.50,largoPant:40},
-
-{talla:45,largoTraje:30,consumoTraje:3.15,largoSaco:30,consumoSaco:1.95,tallaPant:41,consumoPant:1.45,largoPant:38},
-{talla:45,largoTraje:32,consumoTraje:3.25,largoSaco:32,consumoSaco:1.85,tallaPant:41,consumoPant:1.50,largoPant:40},
-
-{talla:46,largoTraje:30,consumoTraje:3.15,largoSaco:30,consumoSaco:1.90,tallaPant:42,consumoPant:1.50,largoPant:38},
-{talla:46,largoTraje:32,consumoTraje:3.25,largoSaco:32,consumoSaco:2.00,tallaPant:43,consumoPant:1.60,largoPant:40},
-
-{talla:47,largoTraje:30,consumoTraje:3.20,largoSaco:30,consumoSaco:2.00,tallaPant:44,consumoPant:1.50,largoPant:38},
-{talla:47,largoTraje:32,consumoTraje:3.30,largoSaco:32,consumoSaco:2.10,tallaPant:44,consumoPant:1.60,largoPant:40},
-
-{talla:48,largoTraje:30,consumoTraje:3.40,largoSaco:30,consumoSaco:2.20,tallaPant:45,consumoPant:1.50,largoPant:38},
-{talla:48,largoTraje:32,consumoTraje:3.50,largoSaco:32,consumoSaco:2.30,tallaPant:45,consumoPant:1.60,largoPant:40},
-
-{talla:49,largoTraje:30,consumoTraje:3.40,largoSaco:30,consumoSaco:2.30,tallaPant:46,consumoPant:1.50,largoPant:38},
-{talla:49,largoTraje:32,consumoTraje:3.50,largoSaco:32,consumoSaco:2.40,tallaPant:46,consumoPant:1.60,largoPant:40},
-
-{talla:50,largoTraje:30,consumoTraje:3.40,largoSaco:30,consumoSaco:2.30,tallaPant:47,consumoPant:1.60,largoPant:38},
-{talla:50,largoTraje:32,consumoTraje:3.50,largoSaco:32,consumoSaco:2.50,tallaPant:47,consumoPant:1.70,largoPant:40},
-
-{talla:51,largoTraje:30,consumoTraje:3.40,largoSaco:30,consumoSaco:2.30,tallaPant:48,consumoPant:1.60,largoPant:38},
-{talla:51,largoTraje:32,consumoTraje:3.50,largoSaco:32,consumoSaco:2.40,tallaPant:48,consumoPant:1.70,largoPant:40},
-
-{talla:52,largoTraje:30,consumoTraje:3.50,largoSaco:30,consumoSaco:2.30,tallaPant:49,consumoPant:1.60,largoPant:38},
-{talla:52,largoTraje:32,consumoTraje:3.60,largoSaco:32,consumoSaco:2.40,tallaPant:49,consumoPant:1.70,largoPant:40},
-
-{talla:53,largoTraje:30,consumoTraje:3.50,largoSaco:30,consumoSaco:2.35,tallaPant:50,consumoPant:1.80,largoPant:38},
-{talla:53,largoTraje:32,consumoTraje:3.60,largoSaco:32,consumoSaco:2.45,tallaPant:50,consumoPant:1.90,largoPant:40},
-
-{talla:54,largoTraje:30,consumoTraje:3.60,largoSaco:30,consumoSaco:2.40,tallaPant:51,consumoPant:1.90,largoPant:38},
-{talla:54,largoTraje:32,consumoTraje:3.70,largoSaco:32,consumoSaco:2.50,tallaPant:51,consumoPant:2.00,largoPant:40},
-
-{talla:55,largoTraje:30,consumoTraje:3.70,largoSaco:30,consumoSaco:2.40,tallaPant:52,consumoPant:1.90,largoPant:38},
-{talla:55,largoTraje:32,consumoTraje:3.80,largoSaco:32,consumoSaco:2.50,tallaPant:52,consumoPant:2.00,largoPant:40},
-
-{talla:56,largoTraje:30,consumoTraje:3.70,largoSaco:30,consumoSaco:2.40,tallaPant:53,consumoPant:1.90,largoPant:38},
-{talla:56,largoTraje:32,consumoTraje:3.80,largoSaco:32,consumoSaco:2.50,tallaPant:53,consumoPant:2.00,largoPant:40},
-
-{talla:57,largoTraje:30,consumoTraje:3.70,largoSaco:30,consumoSaco:2.40,tallaPant:54,consumoPant:2.00,largoPant:40},
-{talla:57,largoTraje:32,consumoTraje:3.80,largoSaco:32,consumoSaco:2.50,tallaPant:55,consumoPant:2.10,largoPant:40}
+{talla:42,largoTraje:32,consumoTraje:3.10,largoSaco:32,consumoSaco:1.85,tallaPant:37,consumoPant:1.45,largoPant:40}
 
 ];
 
 function cargar(){
 
 for(let i=38;i<=57;i++){
+
 document.getElementById("tallaTraje").innerHTML += `<option>${i}</option>`;
+
 }
 
 for(let i=30;i<=55;i++){
+
 document.getElementById("tallaPant").innerHTML += `<option>${i}</option>`;
+
 }
 
 }
@@ -435,11 +406,13 @@ total = item.consumoTraje;
 
 let largoJaquetValor = parseInt(document.getElementById("largoJaquet").value);
 
-let diferencia = largoJaquetValor - largo * 2.54;
+let diferenciaPulgadas = largoJaquetValor - largo;
 
-if(diferencia > 0){
+if(diferenciaPulgadas > 0){
 
-total += diferencia / 100;
+let diferenciaCM = diferenciaPulgadas * 2.54;
+
+total += diferenciaCM / 100;
 
 }
 
@@ -450,21 +423,31 @@ total += (medida * 3) / 100;
 }
 
 detalle = `
+
 <div class="box">
 <b>Talla:</b> ${talla}
 </div>
 
 <div class="box">
-<b>Largo base:</b> ${largo}
+<b>Largo base:</b> ${largo}"
 </div>
 
 <div class="box">
-<b>Largo Jaquet:</b> ${largoJaquetValor}
+<b>Largo Jaquet:</b> ${largoJaquetValor}"
+</div>
+
+<div class="box">
+<b>Diferencia:</b> ${diferenciaPulgadas > 0 ? diferenciaPulgadas : 0} pulgadas
+</div>
+
+<div class="box">
+<b>Extra agregado:</b> ${diferenciaPulgadas > 0 ? (diferenciaPulgadas * 2.54).toFixed(2) : 0} cm
 </div>
 
 <div class="box">
 <b>Consumo base:</b> ${item.consumoTraje} m
 </div>
+
 `;
 
 }
@@ -491,11 +474,13 @@ total = item.consumoSaco;
 
 let largoJaquetValor = parseInt(document.getElementById("largoJaquet").value);
 
-let diferencia = largoJaquetValor - largo;
+let diferenciaPulgadas = largoJaquetValor - largo;
 
-if(diferencia > 0){
+if(diferenciaPulgadas > 0){
 
-total += diferencia / 100;
+let diferenciaCM = diferenciaPulgadas * 2.54;
+
+total += diferenciaCM / 100;
 
 }
 
@@ -506,6 +491,7 @@ total += (medida * 2) / 100;
 }
 
 detalle = `
+
 <div class="box">
 <b>Talla:</b> ${talla}
 </div>
@@ -519,8 +505,17 @@ detalle = `
 </div>
 
 <div class="box">
+<b>Diferencia:</b> ${diferenciaPulgadas > 0 ? diferenciaPulgadas : 0} pulgadas
+</div>
+
+<div class="box">
+<b>Extra agregado:</b> ${diferenciaPulgadas > 0 ? (diferenciaPulgadas * 2.54).toFixed(2) : 0} cm
+</div>
+
+<div class="box">
 <b>Consumo base:</b> ${item.consumoSaco} m
 </div>
+
 `;
 
 }
@@ -546,6 +541,7 @@ return;
 total = item.consumoPant;
 
 detalle = `
+
 <div class="box">
 <b>Talla pantalón:</b> ${talla}
 </div>
@@ -557,11 +553,10 @@ detalle = `
 <div class="box">
 <b>Consumo pantalón:</b> ${item.consumoPant} m
 </div>
+
 `;
 
 }
-
-// AJUSTE AUTOMATICO POR ANCHO
 
 total = total * (1.50 / anchoTela);
 
@@ -577,40 +572,51 @@ ${detalle}
 
 <div class="box">
 <b>Ancho tela:</b><br>
+
 <span class="total">
 ${anchoTela.toFixed(2)} m
 </span>
+
 </div>
 
 <div class="box">
 <b>Total tela</b><br>
+
 <span class="total">
 ${total.toFixed(2)} m
 </span>
+
 </div>
 
 <div class="box">
 <b>Costo tela</b><br>
+
 <span class="total">
 $${costoTela.toFixed(2)}
 </span>
+
 </div>
 
 <div class="box">
 <b>Hechura</b><br>
+
 <span class="total">
 $${precioHechura.toFixed(2)}
 </span>
+
 </div>
 
 <div class="box">
 <b>Total final</b><br>
+
 <span class="total">
 $${costoFinal.toFixed(2)}
 </span>
+
 </div>
 
 </div>
+
 `;
 
 }
@@ -642,4 +648,3 @@ console.log(err);
 </body>
 </html>
 ```
-

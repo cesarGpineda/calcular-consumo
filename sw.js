@@ -1,4 +1,4 @@
-const CACHE = "tela-app-v1";
+const CACHE = "tela-app-v2";
 
 const archivos = [
   "./",
